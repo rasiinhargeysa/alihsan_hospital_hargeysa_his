@@ -14,7 +14,7 @@ IPD = Class.extend(
 			this.currDate =  frappe.datetime.get_today()
 			this.make()
 			this.setupdata_table()
-			this.make_grouping_btn()
+			
 			let myf = this
 			frappe.realtime.on('inp_update', (data) => {
 				// alert("in realtime")

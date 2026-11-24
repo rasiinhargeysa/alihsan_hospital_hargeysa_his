@@ -1,7 +1,7 @@
 {
  "actions": [],
  "allow_rename": 1,
- "autoname": "JSH-COB/.####.-.YYYY.-.MM.-.DD",
+ "autoname": "ASH-COB/.####.-.YYYY.-.MM.-.DD",
  "creation": "2023-06-19 14:45:36.237276",
  "default_view": "List",
  "doctype": "DocType",
@@ -89,7 +89,6 @@
    "label": "Blood Group"
   },
   {
-   "default": "0",
    "fieldname": "alive",
    "fieldtype": "Link",
    "hidden": 1,
@@ -105,7 +104,7 @@
  ],
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2024-12-26 15:12:48.604711",
+ "modified": "2026-11-22 09:50:42.306800",
  "modified_by": "Administrator",
  "module": "HIS",
  "name": "Birth Certificate",
