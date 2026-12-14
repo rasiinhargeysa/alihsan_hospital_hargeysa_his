@@ -12,6 +12,9 @@
             box-sizing: border-box;
             font-family: 'Arial', sans-serif;
         }
+        :root {
+            color-scheme: light;
+        }
 
         body {
             background: #001a33;
@@ -24,7 +27,7 @@
         }
 
        .branding-header {
-            background: #FFFFFF;
+            background: #FFFFFF !important;
             padding: 2vh 4vw;
             display: flex;
             align-items: center;
@@ -227,7 +230,7 @@
 
     <div class="branding-header">
         <div class="hospital-logo">
-            <img id="hodanLogo" src="/files/alihsan.png" alt="Hodan Hospital Logo">
+            <img id="hodanLogo" src="/files/alihsanlogowhite.png" alt="Al-Ihsan Hospital Logo">
         </div>
     </div>
 
@@ -284,8 +287,8 @@
         // fast, reliable fallback close to the original 5s behavior, so a
         // called patient is never missed because of a socket problem.
         let socketConnected = false;
-        const connectedPollInterval    = 30000; // socket healthy
-        const disconnectedPollInterval = 15000;  // socket down
+        const connectedPollInterval    = 10000; // socket healthy
+        const disconnectedPollInterval = 5000;  // socket down
 
         const url = window.location.href;
         let room = url.split("/").pop();

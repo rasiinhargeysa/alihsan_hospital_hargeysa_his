@@ -40,6 +40,10 @@
   "admi",
   "admission_done",
   "remarks",
+  "priority",
+  "anesthetist",
+  "type_of_anesthesia",
+  "case_status",
   "amended_from"
  ],
  "fields": [
@@ -238,12 +242,34 @@
    "fieldname": "admi",
    "fieldtype": "HTML",
    "options": "<h2> <b>Admission</b></h2>"
+  },
+  {
+   "fieldname": "priority",
+   "fieldtype": "Select",
+   "label": "Priority",
+   "options": "\nElective\nUrgent\nEmergency"
+  },
+  {
+   "fieldname": "anesthetist",
+   "fieldtype": "Data",
+   "label": "Anesthetist"
+  },
+  {
+   "fieldname": "type_of_anesthesia",
+   "fieldtype": "Data",
+   "label": "Type of Anesthesia"
+  },
+  {
+   "fieldname": "case_status",
+   "fieldtype": "Data",
+   "label": "Case Status",
+   "options": "Scheduled\nProceeding\nCompleted\nPostponed\nCanceled"
   }
  ],
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2026-09-09 12:09:54.254346",
+ "modified": "2026-12-06 11:15:07.217183",
  "modified_by": "Administrator",
  "module": "HIS",
  "name": "OT Schedules",
